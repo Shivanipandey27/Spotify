@@ -1,0 +1,611 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="icon" href="/images/spotify_logo.png" />
+    <link rel="stylesheet" href="style.css" />
+    <!-- font awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="left-side">
+        <img src="images/white-logo.png" alt="image" class="white-logo" />
+        <div class="home"><i class="fa-solid fa-house"></i></div>
+        <div class="search-bar">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" placeholder="What do you want to play?" />
+          <div class="search-line">|</div>
+          <svg
+            class="custom-inbox-icon"
+            viewBox="0 0 64 64"
+            xmlns="http://www.w3.org/2000/svg"
+            role="img"
+            aria-label="inbox icon"
+          >
+            <path
+              d="M43 18H21c-1.1 0-2 .9-2 2v2h26v-2c0-1.1-.9-2-2-2z"
+              fill="#bfbfbf"
+            />
+
+            <rect x="12" y="24" width="40" height="26" rx="3" fill="#bfbfbf" />
+
+            <ellipse cx="32" cy="37" rx="7.5" ry="4.8" fill="#2f2f2f" />
+          </svg>
+        </div>
+      </div>
+      <div class="right-side">
+        <a class="PSD">Premium</a>
+        <a class="PSD">Supports</a>
+        <a class="PSD">Download</a>
+        <div class="line">|</div>
+        <a class="install"
+          ><i class="fa-regular fa-circle-down"></i> Install App</a
+        >
+        <a class="sign-a">Sign up</a>
+        <div class="login">
+          <a href="login.html" id="button-login">Log in</a>
+        </div>
+      </div>
+    </header>
+    <main>
+      <div class="left-sidebar">
+        <div class="library">
+          <h1>Your Library</h1>
+          <i class="fa-solid fa-plus"></i>
+        </div>
+        <section class="playpod-section">
+          <div class="playpod">
+            <span>
+              <h4>Create your first playlist</h4>
+              <p>It's easy, we'll help you</p>
+            </span>
+            <button>Create Playlist</button>
+          </div>
+          <div class="playpod">
+            <span>
+              <h4>Let's find some podcasts to follow</h4>
+              <p>We'll keep you updated on new episodes</p>
+            </span>
+            <button>Browse podcasts</button>
+          </div>
+        </section>
+        <div class="left-sidebar-footer">
+          <div class="link">
+            <span>Legal </span>
+            <span>Safety & Privacy Center</span>
+            <span>Privacy Policy</span>
+            <span>Cookies</span>
+            <span>About Ads</span>
+            <span>Accessibility</span>
+            <br />
+            <span id="cook">Cookies</span>
+          </div>
+        </div>
+        <div class="foot-btn">
+          <div>
+            <i class="fa-solid fa-globe"></i>
+            English
+          </div>
+        </div>
+      </div>
+
+      <div class="right-sidebar">
+        <!-- Trending songs -->
+        <div class="heading">
+          <h1>Trending songs</h1>
+          <p>Show all</p>
+        </div>
+        <div class="boxes">
+          <!-- box 1 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/img1.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <h3>I'm Done.-|-Popstar<br />Vol.1</h3>
+            <p>Maan Panu</p>
+          </div>
+
+          <!-- box 2 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/img2.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <h3>Haseen</h3>
+            <p>Talwinder, NDS, Rippy Grewal</p>
+          </div>
+
+          <!-- box 3 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/img3.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <h3>Can't Be Us <br /></h3>
+            <p>Prem Dhillon, Sudesh Kumari, The Kidd</p>
+          </div>
+
+          <!-- box 4 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/img4.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <h3>Raat Bha (From "De De Pyaar De 2")<br /></h3>
+            <p>Aditya Rikhari, Payal Dev, Aditya Dev, Kumaar</p>
+          </div>
+
+          <!-- box 5 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/img5.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <h3>Kufar</h3>
+            <p>Diljit Dosanjh, MixSingh, Raj Ranjodh</p>
+          </div>
+
+          <!-- box 6 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/img6.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <h3>Jhoom Sharaabi</h3>
+            <p>Yo Yo Honey Singh, Athar Hayat, Sameer Hayat</p>
+          </div>
+
+          <!-- box 7 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/img7.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <h3>Dhundhala</h3>
+            <p>Yashraj, Talwiinder, Dropped Out</p>
+          </div>
+
+          <!-- box 8 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/img8.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <h3>Deewaniyat (From "Ek Deewane Ki Deewaniyat")</h3>
+            <p>Vishal Mishra, Kaushik-Guddu, Kunaal Vermaa</p>
+          </div>
+        </div>
+
+        <!-- Popular artists -->
+        <div class="heading">
+          <h1>Popular Artists</h1>
+          <p>Show all</p>
+        </div>
+        <div class="boxes">
+          <!-- box 1 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/S1.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <br />
+            <h3>Pritam</h3>
+            <p>Artist</p>
+          </div>
+
+          <!-- box 2 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/S2.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+
+            <h3>A. R. Rahman</h3>
+            <p>Artist</p>
+          </div>
+
+          <!-- box 3 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/S3.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+
+            <h3>Arijit Singh</h3>
+            <p>Artist</p>
+          </div>
+
+          <!-- box 4 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/S4.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <br />
+            <h3>Sachin Jigar</h3>
+            <p>Artist</p>
+          </div>
+
+          <!-- box 5 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/S5.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <br />
+            <h3>Vishal Shekhar</h3>
+            <p>Artist</p>
+          </div>
+
+          <!-- box 6 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/S6.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <br />
+            <h3>Yo Yo Honey Singh</h3>
+            <p>Artist</p>
+          </div>
+
+          <!-- box 7 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/S7.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <br />
+            <h3>Atif Aslam</h3>
+            <p>Artist</p>
+          </div>
+
+          <!-- box 8 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/S8.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <br />
+            <h3>Anirudh Ravichander</h3>
+            <p>Artist</p>
+          </div>
+        </div>
+
+        <!-- Popular albums and singles -->
+        <div class="heading">
+          <h1>Popular albums and singles</h1>
+          <p>Show all</p>
+        </div>
+        <div class="boxes">
+          <!-- box 1 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/A1.png" alt="Aashiqui 2" />
+              <div class="play-btn"></div>
+            </div>
+            <h3>Aashiqui 2</h3>
+            <p>Mithoon, Ankit Tiwari, Jeet Gannguli</p>
+          </div>
+
+          <!-- box 2 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/A2.png" alt="Yeh Jawaani Hai Deewan" />
+              <div class="play-btn"></div>
+            </div>
+            <h3>Yeh Jawaani Hai Deewani</h3>
+            <p>Pritam</p>
+          </div>
+
+          <!-- box 3 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/A3.png" alt="Sanam Teri Kasam" />
+              <div class="play-btn"></div>
+            </div>
+            <h3>Sanam Teri Kasam</h3>
+            <p>Himesh Reshammiya</p>
+          </div>
+
+          <!-- box 4 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/A4.png" alt="Finding He" />
+              <div class="play-btn"></div>
+            </div>
+            <h3>Finding Her</h3>
+            <p>Kushagra, Bharath, Saaheal</p>
+          </div>
+
+          <!-- box 5 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/A5.png" alt="Young G.O.A.T" />
+              <div class="play-btn"></div>
+            </div>
+            <h3>Young G.O.A.T</h3>
+            <p>Cheema Y, Gur Sidhu</p>
+          </div>
+
+          <!-- box 6 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/A6.png" alt="Raanjhan " />
+              <div class="play-btn"></div>
+            </div>
+            <h3>Raanjhan (From Do Patti)</h3>
+            <p>Sachet-Parampara</p>
+          </div>
+
+          <!-- box 7 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/A7.png" alt=" Arijit Singh" />
+              <div class="play-btn"></div>
+            </div>
+            <h3>Ultimate Love Songs - Arijit Singh</h3>
+            <p>Arijit Singh</p>
+          </div>
+
+          <!-- box 8 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/A8.png" alt="Making Memories" />
+              <div class="play-btn"></div>
+            </div>
+            <h3>Making Memories</h3>
+            <p>Karan Aujla, Ikky</p>
+          </div>
+        </div>
+
+        <!-- Popular radio -->
+        <div class="heading">
+          <h1>Popular radio</h1>
+          <p>Show all</p>
+        </div>
+        <div class="boxes">
+          <!-- box 1 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/R1.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <p>With Sachin-Jigar, Jeet Gannguli, Atif Aslam and more</p>
+          </div>
+
+          <!-- box 2 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/R2.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <p>With Pritam, Shaarib Toshi, Sachin-Jigar and more</p>
+          </div>
+
+          <!-- box 3 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/R3.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <p>With A.R. Rahman, Atif Aslam, Salim-Sulaiman and more</p>
+          </div>
+
+          <!-- box 4 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/R4.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <p>With Vinod Rathod, Kumar Sanu, Udit Narayan and more</p>
+          </div>
+
+          <!-- box 5 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/R5.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <p>With Karan Aujla, Shubh, AP Dhillon and more</p>
+          </div>
+
+          <!-- box 6 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/R6.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+
+            <p>With Hariharan, Unnikrishnan, Anirudh and more</p>
+          </div>
+
+          <!-- box 7 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/R7.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <p>With Guru Randhawa, Pritam, Vishal-Shekhar and more</p>
+          </div>
+
+          <!-- box 8 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/R8.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <p>With Shubh, Prem Dhillon, AP Dhillon and more</p>
+          </div>
+        </div>
+
+        <!-- Featured Charts -->
+        <div class="heading">
+          <h1>Featured Charts</h1>
+          <p>Show all</p>
+        </div>
+        <div class="boxes">
+          <!-- box 1 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/F1.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <p>
+              Your weekly update of the most played tracks right now — Global.
+            </p>
+          </div>
+
+          <!-- box 2 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/F2.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <p>
+              Your weekly update of the most played tracks right now — Global.
+            </p>
+          </div>
+
+          <!-- box 3 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/F3.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <p>
+              Your weekly update of the most played tracks right now — Global.
+            </p>
+          </div>
+
+          <!-- box 4 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/F4.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <p>
+              Your weekly update of the most played tracks right now — Global.
+            </p>
+          </div>
+
+          <!-- box 5 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/F5.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <p>
+              Your weekly update of the most played tracks right now — Global.
+            </p>
+          </div>
+
+          <!-- box 6 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/F6.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <p>
+              Your weekly update of the most played tracks right now — Global.
+            </p>
+          </div>
+
+          <!-- box 7 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/F2.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <p>
+              Your weekly update of the most played tracks right now — Global.
+            </p>
+          </div>
+
+          <!-- box 8 -->
+          <div class="box">
+            <div class="img-area">
+              <img src="images/F3.png" alt="" />
+              <div class="play-btn"></div>
+            </div>
+            <p>
+              Your weekly update of the most played tracks right now — Global.
+            </p>
+          </div>
+        </div>
+        <hr />
+        <div class="footer">
+          <section class="foot-section">
+            <ul>
+              <p>Company</p>
+              <span>About</span>
+              <span>Jobs</span>
+              <span>For the Record</span>
+            </ul>
+
+            <ul>
+              <p>Communities</p>
+              <span>For Artists</span>
+              <span>Developers</span>
+              <span>Advertising</span>
+              <span>Investors</span>
+              <span>Vendors</span>
+            </ul>
+
+            <ul>
+              <p>Useful Links</p>
+              <span>Support</span>
+              <span>Free Mobile App</span>
+              <span>Popular by Country</span>
+              <span>Import your music</span>
+            </ul>
+
+            <ul>
+              <p>Spotify Plans</p>
+              <span>Premium Individual</span>
+              <span>Premium Duo</span>
+              <span>Premium Family</span>
+              <span>Premium Student</span>
+              <span>Spotify Free</span>
+            </ul>
+            <div class="social-icons">
+              <div class="social"><i class="fa-brands fa-instagram"></i></div>
+              <div class="social"><i class="fa-brands fa-twitter"></i></div>
+              <div class="social"><i class="fa-brands fa-facebook"></i></div>
+            </div>
+          </section>
+        </div>
+        <hr />
+        <div class="copyright">
+          <p>© 2025 Spotify AB</p>
+        </div>
+      </div>
+    </main>
+    <div class="Sign-Up">
+      <div class="text">
+        <h3>Preview of Spotify</h3>
+        <p>
+          Sign up to get unlimited songs and podcasts with occasional ads. No
+          credit card needed.
+        </p>
+      </div>
+      <button>Sign Up Free</button>
+    </div>
+  </body>
+</html>
